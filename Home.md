@@ -1,1 +1,2 @@
-# fdgh
+# Writing
+Writing is a cognitive and social activity involving neuropsychological and physical processes. The outcome of this activity, also called writing, and sometimes a text, is a series of physically inscribed, mechanically transferred, or digitally represented symbols
