@@ -1,0 +1,1 @@
+An IoT-based underground cable fault detection system primarily contributes to SDG 7 (Affordable and Clean Energy) by improving energy efficiency and reducing waste.
